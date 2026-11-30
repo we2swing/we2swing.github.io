@@ -8,24 +8,22 @@
   <style>
     body {
       font-family: Georgia, "Times New Roman", Times, serif;
-      color: #1a1a1a;
+      color: #222222;
       background-color: #ffffff;
-      line-height: 1.7;
-      max-width: 680px;
-      margin: 56px auto;
+      line-height: 1.65;
+      max-width: 720px;
+      margin: 52px auto;
       padding: 0 24px;
       font-size: 15.5px;
     }
 
     h2 {
-      font-size: 1.1rem;
-      font-weight: normal;
-      letter-spacing: 0.02em;
-      text-transform: uppercase;
-      color: #333333;
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: #111111;
       margin: 34px 0 14px;
-      padding-bottom: 5px;
-      border-bottom: 1px solid #dddddd;
+      padding-bottom: 6px;
+      border-bottom: 1.5px solid #d0d7de;
     }
 
     p {
@@ -38,11 +36,11 @@
     }
 
     li {
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     a {
-      color: #004499;
+      color: #0969da;
       text-decoration: none;
     }
 
@@ -52,98 +50,145 @@
 
     .intro {
       margin-bottom: 24px;
-      color: #222222;
+    }
+
+    .role {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: #111111;
+    }
+
+    .affiliation {
+      color: #444444;
+      margin-top: 2px;
     }
 
     .links {
       font-size: 0.92rem;
       color: #555555;
-      margin-top: 6px;
+      margin-top: 8px;
     }
 
-    .venue {
+    .pub-list {
+      padding-left: 22px;
+    }
+
+    .pub-list li {
+      margin-bottom: 16px;
+    }
+
+    .pub-title {
+      font-weight: 700;
+      color: #111111;
+      display: block;
+    }
+
+    .pub-authors {
+      color: #444444;
+      font-size: 0.95rem;
+      display: block;
+      margin-top: 2px;
+    }
+
+    .me {
+      font-weight: 700;
+      color: #111111;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .pub-venue {
+      color: #444444;
+      font-size: 0.94rem;
       font-style: italic;
+      display: block;
+      margin-top: 2px;
+    }
+
+    .venue-short {
+      font-style: normal;
+      font-weight: 700;
+      color: #111111;
     }
 
     .year {
-      color: #555555;
+      font-weight: 700;
+      color: #111111;
     }
   </style>
 </head>
 <body>
 
   <div class="intro">
-    <p>
-      Ph.D. Student in Cyberspace Security<br />
-      School of Cybersecurity, Northwestern Polytechnical University
-    </p>
-    <p class="links">
+    <div class="role">Ph.D. Student in Cyberspace Security</div>
+    <div class="affiliation">School of Cybersecurity, Northwestern Polytechnical University</div>
+    <div class="links">
       GitHub: <a href="https://github.com/we2swing" target="_blank" rel="noopener">github.com/we2swing</a>
       <!-- 如需显示学校邮箱，可取消下面这行的注释并替换为你的机构邮箱 -->
       <!-- &nbsp;&middot;&nbsp; Email: yourname@mail.nwpu.edu.cn -->
-    </p>
+    </div>
   </div>
 
   <h2>Research Interests</h2>
   <p>
-    My research centers on automated vulnerability discovery and protocol security, with a particular focus on cross-layer state inconsistency and the resulting resource management issues.
+    My research centers on <strong>automated vulnerability discovery</strong> and <strong>protocol security</strong>, with a particular focus on cross-layer state inconsistency and the resulting resource management issues.
   </p>
   <ul>
-    <li>AI Agent-assisted vulnerability discovery and verification</li>
-    <li>Network protocol stack and Linux kernel security (TCP/IP, NAT/CGNAT)</li>
-    <li>State consistency and resource management security in AI infrastructure</li>
-    <li>In-vehicle network (CAN bus) physical-layer intrusion detection</li>
+    <li><strong>AI for Security:</strong> AI Agent-assisted vulnerability discovery and verification.</li>
+    <li><strong>Network &amp; Kernel Security:</strong> TCP/IP protocol stack, NAT/CGNAT state tracking, and Linux kernel security.</li>
+    <li><strong>AI Infrastructure Security:</strong> State consistency and resource management security in AI infrastructure.</li>
+    <li><strong>In-Vehicle Network Security:</strong> CAN bus physical-layer fingerprinting and intrusion detection.</li>
   </ul>
 
   <h2>Publications</h2>
-  <ol>
+  <ol class="pub-list">
     <li>
-      Z. Deng, L. Si, J. Lei, J. Wang, Y. Qiao, Y. Yu, and J. Liu.
-      The Price of Mitigation: Off-Path TCP Hijacking in NATs via SYN Cookies and Challenge ACKs.
-      <span class="venue">Network and Distributed System Security Symposium (NDSS)</span>, 2027 (to appear).
+      <span class="pub-title">The Price of Mitigation: Off-Path TCP Hijacking in NATs via SYN Cookies and Challenge ACKs</span>
+      <span class="pub-authors"><span class="me">Z. Deng</span>, L. Si, J. Lei, J. Wang, Y. Qiao, Y. Yu, and J. Liu</span>
+      <span class="pub-venue">Network and Distributed System Security Symposium (<span class="venue-short">NDSS 2027</span>), to appear.</span>
     </li>
     <li>
-      Z. Deng, J. Lei, Q. Fu, J. Wang, and J. Liu.
-      BitIDS: Utilizing the IDE Signal to Detect DUET Attack.
-      <span class="venue">Annual Computer Security Applications Conference (ACSAC)</span>, 2026.
+      <span class="pub-title">BitIDS: Utilizing the IDE Signal to Detect DUET Attack</span>
+      <span class="pub-authors"><span class="me">Z. Deng</span>, J. Lei, Q. Fu, J. Wang, and J. Liu</span>
+      <span class="pub-venue">Annual Computer Security Applications Conference (<span class="venue-short">ACSAC 2026</span>).</span>
     </li>
     <li>
-      Z. Deng, X. Zheng, J. Qin, and J. Liu.
-      VSSIDS: A Novel Intrusion Detection Scheme Based on Signal Stretching for In-Vehicle Networks.
-      <span class="venue">IEEE Global Communications Conference (GLOBECOM)</span>, pp. 955–960, 2025.
+      <span class="pub-title">VSSIDS: A Novel Intrusion Detection Scheme Based on Signal Stretching for In-Vehicle Networks</span>
+      <span class="pub-authors"><span class="me">Z. Deng</span>, X. Zheng, J. Qin, and J. Liu</span>
+      <span class="pub-venue">IEEE Global Communications Conference (<span class="venue-short">GLOBECOM 2025</span>), pp. 955–960.</span>
     </li>
     <li>
-      Z. Deng, Y. Yang, X. Zheng, J. Lei, F. Hui, and J. Liu.
-      A Robust Voltage-Based Intrusion Detection System for In-Vehicle Network.
-      <span class="venue">IEEE 101st Vehicular Technology Conference (VTC2025-Spring)</span>, pp. 1–5, 2025.
+      <span class="pub-title">A Robust Voltage-Based Intrusion Detection System for In-Vehicle Network</span>
+      <span class="pub-authors"><span class="me">Z. Deng</span>, Y. Yang, X. Zheng, J. Lei, F. Hui, and J. Liu</span>
+      <span class="pub-venue">IEEE 101st Vehicular Technology Conference (<span class="venue-short">VTC2025-Spring</span>), pp. 1–5.</span>
     </li>
     <li>
-      Z. Deng, J. Liu, Y. Xun, and J. Qin.
-      IdentifierIDS: A Practical Voltage-Based Intrusion Detection System for Real In-Vehicle Networks.
-      <span class="venue">IEEE Transactions on Information Forensics and Security (TIFS)</span>, vol. 19, pp. 661–676, 2024.
+      <span class="pub-title">IdentifierIDS: A Practical Voltage-Based Intrusion Detection System for Real In-Vehicle Networks</span>
+      <span class="pub-authors"><span class="me">Z. Deng</span>, J. Liu, Y. Xun, and J. Qin</span>
+      <span class="pub-venue">IEEE Transactions on Information Forensics and Security (<span class="venue-short">IEEE TIFS</span>), vol. 19, pp. 661–676, 2024.</span>
     </li>
     <li>
-      Z. Deng, Y. Xun, J. Liu, S. Li, and Y. Zhao.
-      A Novel Intrusion Detection System for Next Generation In-Vehicle Networks.
-      <span class="venue">IEEE Global Communications Conference (GLOBECOM)</span>, pp. 2098–2103, 2022.
+      <span class="pub-title">A Novel Intrusion Detection System for Next Generation In-Vehicle Networks</span>
+      <span class="pub-authors"><span class="me">Z. Deng</span>, Y. Xun, J. Liu, S. Li, and Y. Zhao</span>
+      <span class="pub-venue">IEEE Global Communications Conference (<span class="venue-short">GLOBECOM 2022</span>), pp. 2098–2103.</span>
     </li>
     <li>
-      Z. Deng, Y. Xun, J. Liu, and Y. Zhao.
-      A Lightweight Sender Identification Scheme Based on Vehicle Physical Layer Characteristics.
-      <span class="venue">IEEE International Conference on Communications (ICC)</span>, pp. 3334–3339, 2022.
+      <span class="pub-title">A Lightweight Sender Identification Scheme Based on Vehicle Physical Layer Characteristics</span>
+      <span class="pub-authors"><span class="me">Z. Deng</span>, Y. Xun, J. Liu, and Y. Zhao</span>
+      <span class="pub-venue">IEEE International Conference on Communications (<span class="venue-short">ICC 2022</span>), pp. 3334–3339.</span>
     </li>
   </ol>
 
   <h2>Vulnerability Disclosure</h2>
   <ul>
-    <li>CVE-2026-23247 — Linux kernel TCP protocol stack vulnerability (patch merged into mainline).</li>
+    <li><strong>CVE-2026-23247</strong> — Linux kernel TCP protocol stack vulnerability (patch merged into mainline).</li>
   </ul>
 
   <h2>Education</h2>
   <ul>
-    <li><span class="year">2023 – Present:</span> Ph.D. in Cyberspace Security, Northwestern Polytechnical University</li>
-    <li><span class="year">2020 – 2023:</span> M.S. in Cyberspace Security, Xidian University</li>
-    <li><span class="year">2016 – 2020:</span> B.S. in Information Security, Chengdu University of Information Technology</li>
+    <li><span class="year">2023 – Present:</span> <strong>Ph.D.</strong> in Cyberspace Security, Northwestern Polytechnical University</li>
+    <li><span class="year">2020 – 2023:</span> <strong>M.S.</strong> in Cyberspace Security, Xidian University</li>
+    <li><span class="year">2016 – 2020:</span> <strong>B.S.</strong> in Information Security, Chengdu University of Information Technology</li>
   </ul>
 
 </body>
